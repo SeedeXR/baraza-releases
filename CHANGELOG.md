@@ -3,6 +3,21 @@
 All notable changes to Baraza VR are documented here. Newest release first.
 Baraza VR is an Afro-futuristic VR courtroom drama for Meta Quest 3.
 
+## [0.2.6] - 2026-12-10
+A small update: a cleaner restart, and anonymous reports that help us fix problems faster.
+
+### Added
+- Baraza now sends anonymous reports about how the experience runs: frame rate, memory, errors, and how far each visit goes. Your spoken answers are understood on the headset and never leave it, and nothing is tied to your name or account.
+
+### Fixed
+- Restarting the experience (taking the headset off for a while, staying still too long, or choosing Restart) no longer leaves the Judge's last line playing over the opening.
+
+### Known Issues
+- The headset can get warm during a long stay in the tall grass outside the dome.
+- The court can take several seconds to transcribe an answer, and the picture may stutter for a moment while it does.
+- The question panel shows a placeholder line while it waits for your answer.
+- The elephant calf can brush against its mother when she turns on the spot.
+
 ## [0.2.5] - 2026-11-24
 The court comes alive: a new Judge, living councillors, the Curator, and a ghost on the plain.
 
