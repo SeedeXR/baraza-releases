@@ -17,13 +17,13 @@ The council now listens to the meaning of what you say, not to single words.
 ### Fixed
 - An answer left unfinished by one visitor no longer carries over to the next.
 - If the microphone fails while opening, SPEAK keeps working.
+- The question panel no longer shows a placeholder line while it waits for your answer.
 
 ### Known Issues
 - The council understands English only.
 - The council can be fooled by fine words that say very little, and by made-up sounds.
 - The headset can get warm during a long stay in the tall grass outside the dome.
 - The court can take several seconds to transcribe an answer, and the picture may stutter for a moment while it does.
-- The question panel shows a placeholder line while it waits for your answer.
 - The elephant calf can brush against its mother when she turns on the spot.
 
 ## [0.2.6] - 2026-12-10
