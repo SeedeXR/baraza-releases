@@ -19,7 +19,6 @@ The council now listens to the meaning of what you say, not to single words.
 - If the microphone fails while opening, SPEAK keeps working.
 
 ### Known Issues
-- The new judge has been tested on a computer, and not yet in a full trial on the headset. If it cannot run, the court uses the earlier way of scoring.
 - The council understands English only.
 - The council can be fooled by fine words that say very little, and by made-up sounds.
 - The headset can get warm during a long stay in the tall grass outside the dome.
