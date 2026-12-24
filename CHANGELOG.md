@@ -3,6 +3,30 @@
 All notable changes to Baraza VR are documented here. Newest release first.
 Baraza VR is an Afro-futuristic VR courtroom drama for Meta Quest 3.
 
+## [0.2.7] - 2026-12-24
+The council now listens to the meaning of what you say, not to single words.
+
+### Added
+- A new judge of your answers. It reads your whole sentence and weighs whether you were honest, instead of looking for certain words. It runs on the headset, and your words still never leave it.
+
+### Changed
+- Honest answers in plain words are treated more fairly. In our own tests, far fewer sincere people were found guilty.
+- If you never speak during the trial, the verdict is now guilty. If you try to speak and the microphone fails, you are not found guilty for it.
+- The download is smaller.
+
+### Fixed
+- An answer left unfinished by one visitor no longer carries over to the next.
+- If the microphone fails while opening, SPEAK keeps working.
+
+### Known Issues
+- The new judge has been tested on a computer, and not yet in a full trial on the headset. If it cannot run, the court uses the earlier way of scoring.
+- The council understands English only.
+- The council can be fooled by fine words that say very little, and by made-up sounds.
+- The headset can get warm during a long stay in the tall grass outside the dome.
+- The court can take several seconds to transcribe an answer, and the picture may stutter for a moment while it does.
+- The question panel shows a placeholder line while it waits for your answer.
+- The elephant calf can brush against its mother when she turns on the spot.
+
 ## [0.2.6] - 2026-12-10
 A small update: a cleaner restart, and anonymous reports that help us fix problems faster.
 
